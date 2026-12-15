@@ -1,1 +1,1 @@
-FROM memcached:1.6.45
+FROM memcached:1.6.46
